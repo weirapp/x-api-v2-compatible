@@ -8,8 +8,8 @@
     "examples"
   ],
   "includeExtensions": [
-    "py",
-    "mjs"
+    ".py",
+    ".mjs"
   ],
   "excludeFiles": [
     "check.py",
