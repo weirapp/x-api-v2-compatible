@@ -22,7 +22,6 @@ WORKS = [
 ]
 NOTES = {
     "users/:id/mentions": "with the username in place of the id",
-    "users/by": "one username a call",
 }
 INSTEAD = [
     ("tweets/search/stream", "live alerts for up to 50 accounts, or a saved search: https://weirapp.io/twitter-alerts"),

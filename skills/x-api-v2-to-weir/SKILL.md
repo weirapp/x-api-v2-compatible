@@ -18,7 +18,7 @@ Weir answers 18 GET endpoints of X's API v2 at the same paths, with the same par
    Read the key from the environment variable `WEIR_API_KEY`. Never write a key into a file.
 4. A project that also posts needs two clients: X's for writing, Weir's for reading.
 5. Look for code that depends on what is different: pages hold about 20 posts, so follow `meta.next_token`;
-   `/2/users/:id/mentions` takes a username; `/2/users/by` takes one username a call.
+   `/2/users/:id/mentions` takes a username.
 6. Run one read and check that `data` is there. The header `x-weir-missing-fields` names fields that Weir does not have.
 
 Errors: 402 is out of credits, do not retry. 429 says in `x-rate-limit-reset` and `Retry-After` when to go on. 501 is a path Weir

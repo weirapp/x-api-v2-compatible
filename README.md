@@ -39,7 +39,7 @@ python check.py path/to/your/project
 | --- | --- |
 | Search | `/2/tweets/search/recent`, `/2/tweets/search/all` |
 | Posts | `/2/tweets?ids=`, `/2/tweets/:id`, `/2/tweets/:id/quote_tweets`, `/2/tweets/:id/retweeted_by` |
-| Accounts | `/2/users?ids=`, `/2/users/:id`, `/2/users/by?usernames=`, `/2/users/by/username/:username` |
+| Accounts | `/2/users?ids=` and `/2/users/by?usernames=` (up to 100 in one call), `/2/users/:id`, `/2/users/by/username/:username` |
 | Of an account | `/2/users/:id/tweets`, `/2/users/:username/mentions`, `/2/users/:id/followers`, `/2/users/:id/following` |
 | Lists and Spaces | `/2/lists/:id`, `/2/lists/:id/tweets`, `/2/lists/:id/members`, `/2/spaces/:id` |
 
@@ -101,7 +101,9 @@ https://github.com/weirapp/x-api-v2-compatible.
 ## What is different
 
 - **Pages hold about 20 posts,** whatever `max_results` says. `meta.next_token` leads on, and paginators follow it.
-- **Mentions take the username** in the place of the id, and `/2/users/by` takes one username a call.
+- **Mentions take the username** in the place of the id.
+- **Lookups of several accounts work as at X:** up to 100 in one call, by username or by id. Names that don't exist come back
+  in `errors`.
 - **Searches can go back further.** With a `start_time`, `/2/tweets/search/recent` is not limited to 7 days.
 - **A field Weir does not have is left out** and named in the header `x-weir-missing-fields`.
 - **HTTP 429 carries `x-rate-limit-reset`,** as X's does. HTTP 402 means the credits are used up.
