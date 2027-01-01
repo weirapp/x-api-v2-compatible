@@ -7,10 +7,6 @@
     "skills",
     "examples"
   ],
-  "includeExtensions": [
-    ".py",
-    ".mjs"
-  ],
   "excludeFiles": [
     "check.py",
     "LICENSE"
