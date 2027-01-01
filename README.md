@@ -108,7 +108,8 @@ https://github.com/weirapp/x-api-v2-compatible.
 - **A field Weir does not have is left out** and named in the header `x-weir-missing-fields`.
 - **HTTP 429 carries `x-rate-limit-reset`,** as X's does. HTTP 402 means the credits are used up.
 
-Every endpoint with its cost, the search operators and the errors: [docs.weirapp.io/x-api-v2](https://docs.weirapp.io/x-api-v2).
+Every endpoint with its cost, the search operators and the errors: [the guide](docs/guide.md), also at
+[docs.weirapp.io/x-api-v2](https://docs.weirapp.io/x-api-v2).
 
 ## Questions
 

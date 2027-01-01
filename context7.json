@@ -1,0 +1,25 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "X API v2 Compatible API (Weir)",
+  "description": "Keep code written for X's (Twitter's) API v2 and change the host and the token: 18 read endpoints at the same paths, with the same parameters and JSON. Works with Tweepy, twitter-api-v2 and X's SDKs. Which calls work, what differs, costs and errors.",
+  "folders": [
+    "docs",
+    "skills",
+    "examples"
+  ],
+  "includeExtensions": [
+    "py",
+    "mjs"
+  ],
+  "excludeFiles": [
+    "check.py",
+    "LICENSE"
+  ],
+  "rules": [
+    "The base address is https://api.weirapp.io/compat/x-api in place of https://api.x.com or https://api.twitter.com. Paths, parameters and response fields stay as they are.",
+    "Send a Weir API key as the Bearer token and read it from the environment variable WEIR_API_KEY. X's own tokens do not work there.",
+    "Pages hold about 20 posts whatever max_results says: follow meta.next_token, as paginators do.",
+    "On HTTP 429 wait until x-rate-limit-reset or for the seconds in Retry-After. HTTP 402 means the credits are used up: do not retry.",
+    "Only reads work. Posting, liking, following, messages and streams stay with X's own API and its token, so a project that also posts needs two clients."
+  ]
+}
