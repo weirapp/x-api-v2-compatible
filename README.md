@@ -46,7 +46,7 @@ python check.py path/to/your/project
 | Does not work | What to use |
 | --- | --- |
 | Posting, liking, reposting, following, messages, bookmarks | X's own API. Weir only reads, and many programs post through X and read through Weir |
-| Streams and webhooks | [Live alerts](https://weirapp.io/twitter-alerts) for up to 50 accounts, or a [saved search](https://docs.weirapp.io/monitors) |
+| Streams and webhooks | [Live alerts](https://weirapp.io/twitter-alerts) for up to 50 accounts, to a webhook or over a [WebSocket](https://docs.weirapp.io/live-stream), or a [saved search](https://docs.weirapp.io/monitors) |
 | Post counts | Page through the search and count |
 | Who liked a post | Nothing: X made likes private |
 
